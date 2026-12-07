@@ -1,4 +1,16 @@
-# PyME Verde
+# PyME Verde 🌱
+
+[![Pruebas](https://github.com/Sand027/pyme-verde/actions/workflows/pruebas.yml/badge.svg)](https://github.com/Sand027/pyme-verde/actions/workflows/pruebas.yml)
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](LICENSE)
+[![Sitio en vivo](https://img.shields.io/badge/demo-pyme--verde.onrender.com-2ea44f?logo=render&logoColor=white)](https://pyme-verde.onrender.com)
+![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4-000000?logo=express)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14+-4169E1?logo=postgresql&logoColor=white)
+
+<p align="center">
+  <img src="docs/capturas/01-inicio.png" alt="Página de inicio de PyME Verde" width="49%">
+  <img src="docs/capturas/05-tablero.png" alt="Tablero de indicadores" width="49%">
+</p>
 
 Aplicación web para que una pequeña empresa registre sus consumos, residuos, producción y actividades sociales, calcule indicadores contra metas y dé seguimiento a un plan de mejora con responsables, fechas y evidencias.
 
@@ -26,7 +38,7 @@ Node.js 22, Express 4, EJS, PostgreSQL 14+ (`pg`), express-session con almacén 
 Requisitos: Node.js 20 o superior y Git. PostgreSQL es opcional, porque `npm run db:local` levanta uno embebido.
 
 ```bash
-git clone <url del repositorio>
+git clone https://github.com/Sand027/pyme-verde.git
 cd pyme-verde
 npm install
 cp .env.example .env
@@ -128,6 +140,12 @@ tests/           pruebas automatizadas
 docs/            documentación de la entrega
 ```
 
+## Contribuir
+
+¿Encontraste un error o tienes una idea? Abre un [issue](https://github.com/Sand027/pyme-verde/issues) o manda un Pull Request; lee primero la [guía para contribuir](CONTRIBUTING.md). Las fallas de seguridad se reportan en privado ([SECURITY.md](SECURITY.md)).
+
+Si el proyecto te sirvió, dale una ⭐ al repositorio.
+
 ## Licencia
 
-MIT. Las fotografías de la sección pública tienen su propia licencia, indicada en `/creditos`.
+[MIT](LICENSE). Las fotografías de la sección pública tienen su propia licencia, indicada en `/creditos`.
