@@ -166,6 +166,7 @@
 .pv-probar__botones { display: flex; flex-wrap: wrap; gap: var(--s-3); }
 .pv-probar__botones .btn[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 2px; }
 .pv-probar__json { margin: 0; max-height: 480px; overflow: auto; padding: var(--s-5); border-radius: 16px; background: #2b241e; color: #f6f1e7; font: 400 13px/1.55 var(--font-mono); }
+.pv-probar__json code { background: none; color: inherit; padding: 0; border-radius: 0; font: inherit; }
 @media (max-width: 1023px) { .pv-api { grid-template-columns: minmax(0, 1fr); } .pv-api__toc { position: static; } .pv-op__tabla { display: block; overflow-x: auto; } }
 
 /* ---------------------------------------------------------------- ajustes de lectura */
